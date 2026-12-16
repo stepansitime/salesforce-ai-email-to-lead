@@ -1,0 +1,12 @@
+# Salesforce
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.log
+node_modules/
